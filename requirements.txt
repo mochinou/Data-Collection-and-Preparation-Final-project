@@ -1,0 +1,14 @@
+# BIOSFERA medicines pipeline -- dependencies
+# Install with:  pip install -r requirements.txt
+
+# Headless browser automation (scrapes the JavaScript-rendered SPA)
+playwright>=1.40.0
+
+# Data cleaning / tabular handling
+pandas>=2.0.0
+
+# Workflow orchestration (Airflow DAG)
+apache-airflow>=2.7.0
+
+# After installing, also fetch the browser binary once:
+#   playwright install chromium
